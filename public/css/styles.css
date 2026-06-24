@@ -2,8 +2,8 @@
 .main-panel {
   border: 1px solid silver;
   display: flex;
-  height: 600px;
-  width: 1188px;
+  block-size: 600px;
+  inline-size: 1188px;
   padding: 10px;
 }
 
@@ -11,20 +11,20 @@
 #ss {
   border: 1px solid gray;
   flex: none;
-  height: 600px;
-  width: 674px;
+  block-size: 600px;
+  inline-size: 674px;
 }
 
 /* ピボットパネルに関連する要素のスタイル */
 .pivot-table-panel {
   flex: none;
-  height: 600px;
-  width: 500px;
-  margin-left: 10px;
+  block-size: 600px; 
+  inline-size: 500px;
+  margin-inline-start: 10px;
 }
 
 #panel {
   border: 1px solid gray;
-  height: 570px;
-  margin-top: 4px;
+  block-size: 570px; 
+  margin-block-start: 4px; 
 }
