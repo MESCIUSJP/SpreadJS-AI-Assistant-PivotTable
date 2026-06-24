@@ -1,0 +1,30 @@
+/* メインパネルのスタイル */
+.main-panel {
+  border: 1px solid silver;
+  display: flex;
+  height: 600px;
+  width: 1188px;
+  padding: 10px;
+}
+
+/* SpreadJSのスタイル */
+#ss {
+  border: 1px solid gray;
+  flex: none;
+  height: 600px;
+  width: 674px;
+}
+
+/* ピボットパネルに関連する要素のスタイル */
+.pivot-table-panel {
+  flex: none;
+  height: 600px;
+  width: 500px;
+  margin-left: 10px;
+}
+
+#panel {
+  border: 1px solid gray;
+  height: 570px;
+  margin-top: 4px;
+}
